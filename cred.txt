@@ -1,0 +1,6 @@
+database password = bannu@N1711
+database url = https://zivjviqblzybwmkevviv.supabase.co
+
+
+
+main = postgresql://postgres:bannu@N1711@db.zivjviqblzybwmkevviv.supabase.co:5432/postgres
